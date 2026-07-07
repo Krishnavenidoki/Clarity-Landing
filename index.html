@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Clarity — The Spreadsheet Replacement for Growing Teams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============================== Nav ============================== -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="nav__logo">Clarity</a>
+
+      <button class="nav__toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <ul class="nav__links" id="nav-links">
+        <li class="nav__link"><a href="#features">Features</a></li>
+        <li class="nav__link"><a href="#how-it-works">How It Works</a></li>
+        <li class="nav__link"><a href="#pricing">Pricing</a></li>
+        <li class="nav__link"><a href="#testimonials">Testimonials</a></li>
+      </ul>
+
+      <a href="#pricing" class="nav__cta btn btn--primary">Get Started</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ============================== Hero ============================== -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <h1 class="hero__headline">
+          The spreadsheet replacement built for
+          <span
+            class="hero__typewriter"
+            data-typewriter-words='["Finance teams", "Operations teams", "Sales teams", "Growing teams"]'
+            aria-hidden="true"
+          ></span>
+          <span class="sr-only">finance, operations, and sales teams — every growing team.</span>
+        </h1>
+        <p class="hero__subheadline">Clarity gives growing teams one connected workspace for data, workflows, and reporting — the power of a database with the simplicity of a spreadsheet.</p>
+        <div class="hero__actions">
+          <a href="#pricing" class="btn btn--primary hero__cta-primary" data-open-modal="signup">Start Free Trial</a>
+          <a href="#how-it-works" class="btn btn--secondary hero__cta-secondary">Watch Demo</a>
+        </div>
+        <div class="hero__visual">
+          <!-- Placeholder product mockup — swap for a real screenshot in assets/images/ when available -->
+          <div class="hero__mockup" aria-hidden="true">
+            <div class="hero__mockup-bar">
+              <span class="hero__mockup-dot"></span>
+              <span class="hero__mockup-dot"></span>
+              <span class="hero__mockup-dot"></span>
+            </div>
+            <div class="hero__mockup-body"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================== Social Proof =========================== -->
+    <section class="social-proof" id="social-proof">
+      <div class="container social-proof__inner reveal">
+        <p class="social-proof__label">Trusted by finance and operations teams at</p>
+        <!-- Text wordmarks placeholder — swap for real customer logo SVGs in assets/images/ when available -->
+        <ul class="social-proof__logos">
+          <li class="social-proof__logo">Northwind</li>
+          <li class="social-proof__logo">Vertex Retail</li>
+          <li class="social-proof__logo">Anchorpoint</li>
+          <li class="social-proof__logo">Meridian Foods</li>
+          <li class="social-proof__logo">Brightline Logistics</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================ Features ============================= -->
+    <section class="features" id="features">
+      <div class="container">
+        <div class="features__header reveal">
+          <h2 class="features__heading">Everything a spreadsheet can't do, built in</h2>
+          <p class="features__subheading">Clarity keeps the flexibility your team loves and removes the risk that comes with it.</p>
+        </div>
+        <!-- Inline SVG icons — no external asset files required -->
+        <div class="features__grid">
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="feature-card__title">Real-time collaboration</h3>
+            <p class="feature-card__description">Work in the same dataset at once, without broken links, version conflicts, or emailed copies.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3 class="feature-card__title">No-code automation</h3>
+            <p class="feature-card__description">Replace fragile formulas and macros with automations that run reliably, every time.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+            </div>
+            <h3 class="feature-card__title">Role-based permissions</h3>
+            <p class="feature-card__description">Control exactly who can view, edit, or export each dataset — down to the row and column.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>
+            </div>
+            <h3 class="feature-card__title">Live dashboards</h3>
+            <p class="feature-card__description">Turn raw data into shareable reports and dashboards that update automatically.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================== How It Works =========================== -->
+    <section class="how-it-works" id="how-it-works">
+      <div class="container">
+        <div class="how-it-works__header reveal">
+          <h2 class="how-it-works__heading">Get started in three steps</h2>
+          <p class="how-it-works__subheading">Move your team off spreadsheets without a painful migration.</p>
+        </div>
+        <ol class="how-it-works__steps">
+          <li class="step reveal">
+            <span class="step__number">1</span>
+            <h3 class="step__title">Import your spreadsheets</h3>
+            <p class="step__description">Bring in existing Excel or Google Sheets files in minutes — Clarity keeps your structure and formulas intact.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__number">2</span>
+            <h3 class="step__title">Set up your workspace</h3>
+            <p class="step__description">Define permissions, automations, and views for your team without writing a line of code.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__number">3</span>
+            <h3 class="step__title">Go live, together</h3>
+            <p class="step__description">Your whole team works from one source of truth, with every change tracked and reversible.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================== Testimonials ========================== -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <h2 class="testimonials__heading reveal">Loved by teams who used to live in spreadsheets</h2>
+        <!-- Initials avatars placeholder — swap for real photos in assets/images/ when available -->
+        <div class="testimonials__grid">
+          <figure class="testimonial-card reveal">
+            <blockquote class="testimonial-card__quote">"We replaced 40+ spreadsheets with one Clarity workspace. Month-end close went from five days to one."</blockquote>
+            <figcaption class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">PN</div>
+              <div class="testimonial-card__meta">
+                <span class="testimonial-card__name">Priya Nandan</span>
+                <span class="testimonial-card__role">VP of Finance, Meridian Foods</span>
+              </div>
+            </figcaption>
+          </figure>
+          <figure class="testimonial-card reveal">
+            <blockquote class="testimonial-card__quote">"Our ops team stopped fighting version control. Everyone sees the same numbers, in real time."</blockquote>
+            <figcaption class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">DO</div>
+              <div class="testimonial-card__meta">
+                <span class="testimonial-card__name">Daniel Ortiz</span>
+                <span class="testimonial-card__role">Director of Operations, Northwind</span>
+              </div>
+            </figcaption>
+          </figure>
+          <figure class="testimonial-card reveal">
+            <blockquote class="testimonial-card__quote">"Clarity paid for itself in the first month just from the errors it caught."</blockquote>
+            <figcaption class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">SK</div>
+              <div class="testimonial-card__meta">
+                <span class="testimonial-card__name">Sarah Kim</span>
+                <span class="testimonial-card__role">Controller, Brightline Logistics</span>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= Pricing ============================= -->
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <div class="pricing__header reveal">
+          <h2 class="pricing__heading">Simple, transparent pricing</h2>
+          <p class="pricing__subheading">Pick the plan that fits your team. Upgrade anytime.</p>
+        </div>
+
+        <div class="pricing__toggle reveal">
+          <span class="pricing__toggle-label" data-toggle-label="monthly">Monthly</span>
+          <button
+            type="button"
+            class="pricing__toggle-switch"
+            id="pricing-toggle"
+            role="switch"
+            aria-checked="false"
+            aria-label="Toggle annual billing"
+          >
+            <span class="pricing__toggle-thumb"></span>
+          </button>
+          <span class="pricing__toggle-label" data-toggle-label="annual">Annual</span>
+          <span class="pricing__toggle-save">Save 20%</span>
+        </div>
+
+        <div class="pricing__grid">
+
+          <article class="pricing-card pricing-card--starter reveal">
+            <h3 class="pricing-card__name">Starter</h3>
+            <p class="pricing-card__price">$<span class="pricing-card__price-amount" data-monthly="29" data-annual="23">29</span><span class="pricing-card__period">/user/mo</span></p>
+            <p class="pricing-card__billing-note" hidden>Billed annually</p>
+            <p class="pricing-card__description">For small teams replacing their first spreadsheets.</p>
+            <ul class="pricing-card__features">
+              <li class="pricing-card__feature">Up to 10 users</li>
+              <li class="pricing-card__feature">5 workspaces</li>
+              <li class="pricing-card__feature">CSV import/export</li>
+              <li class="pricing-card__feature">Standard support</li>
+            </ul>
+            <a href="#" class="btn btn--secondary pricing-card__cta" data-open-modal="signup">Start Free Trial</a>
+          </article>
+
+          <article class="pricing-card pricing-card--pro pricing-card--highlighted reveal">
+            <span class="pricing-card__badge">Most Popular</span>
+            <h3 class="pricing-card__name">Pro</h3>
+            <p class="pricing-card__price">$<span class="pricing-card__price-amount" data-monthly="59" data-annual="47">59</span><span class="pricing-card__period">/user/mo</span></p>
+            <p class="pricing-card__billing-note" hidden>Billed annually</p>
+            <p class="pricing-card__description">For growing teams that need automation and control.</p>
+            <ul class="pricing-card__features">
+              <li class="pricing-card__feature">Unlimited users</li>
+              <li class="pricing-card__feature">Unlimited workspaces</li>
+              <li class="pricing-card__feature">Advanced automations</li>
+              <li class="pricing-card__feature">Role-based permissions</li>
+              <li class="pricing-card__feature">Priority support</li>
+            </ul>
+            <a href="#" class="btn btn--primary pricing-card__cta" data-open-modal="signup">Start Free Trial</a>
+          </article>
+
+          <article class="pricing-card pricing-card--enterprise reveal">
+            <h3 class="pricing-card__name">Enterprise</h3>
+            <p class="pricing-card__price">Custom</p>
+            <p class="pricing-card__description">For organizations with advanced security and compliance needs.</p>
+            <ul class="pricing-card__features">
+              <li class="pricing-card__feature">SSO &amp; SCIM</li>
+              <li class="pricing-card__feature">Dedicated onboarding</li>
+              <li class="pricing-card__feature">Audit logs &amp; compliance reporting</li>
+            </ul>
+            <a href="#" class="btn btn--secondary pricing-card__cta">Contact Sales</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ Final CTA ============================ -->
+    <section class="final-cta" id="final-cta">
+      <div class="container final-cta__inner reveal">
+        <h2 class="final-cta__headline">Ready to leave spreadsheet chaos behind?</h2>
+        <a href="#pricing" class="btn btn--primary final-cta__button" data-open-modal="signup">Start Your Free Trial</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== Footer ============================= -->
+  <footer class="footer" id="footer">
+    <div class="container footer__inner">
+
+      <div class="footer__brand">
+        <a href="#hero" class="footer__logo">Clarity</a>
+      </div>
+
+      <nav class="footer__links" aria-label="Footer">
+        <ul class="footer__link-group">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+        <ul class="footer__link-group">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </nav>
+
+      <!-- Text-abbreviation placeholders — swap for real brand icon SVGs in assets/icons/ when available -->
+      <div class="footer__socials">
+        <a href="#" class="footer__social-icon" aria-label="X (Twitter)">X</a>
+        <a href="#" class="footer__social-icon" aria-label="LinkedIn">in</a>
+        <a href="#" class="footer__social-icon" aria-label="GitHub">GH</a>
+      </div>
+
+      <p class="footer__copyright">&copy; 2026 Clarity. All rights reserved.</p>
+
+    </div>
+  </footer>
+
+  <!-- ============================== Signup Modal ============================== -->
+  <div class="modal" id="signup-modal" hidden>
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="signup-modal-title">
+      <button type="button" class="modal__close" data-modal-close aria-label="Close">&times;</button>
+
+      <form class="modal__form" id="signup-form" novalidate>
+        <h2 class="modal__title" id="signup-modal-title">Start your free trial</h2>
+        <p class="modal__subtitle">No credit card required. Set up your workspace in minutes.</p>
+
+        <div class="modal__field">
+          <label for="signup-name" class="modal__label">Full name</label>
+          <input type="text" id="signup-name" name="name" class="modal__input" autocomplete="name" required>
+        </div>
+
+        <div class="modal__field">
+          <label for="signup-email" class="modal__label">Work email</label>
+          <input type="email" id="signup-email" name="email" class="modal__input" autocomplete="email" required>
+        </div>
+
+        <button type="submit" class="btn btn--primary modal__submit">Start Free Trial</button>
+      </form>
+
+      <div class="modal__success" role="status" aria-live="polite" tabindex="-1" hidden>
+        <!-- Filled in by initSignupModal() in script.js on successful submit -->
+        <button type="button" class="btn btn--secondary modal__success-close" data-modal-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
